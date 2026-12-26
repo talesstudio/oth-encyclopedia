@@ -2,16 +2,17 @@ const Glow = (() => {
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const linear = value => value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
   const grey = linear(214 / 255);
+  const seen = (...tones) => tones.map(tone => linear(tone / 255) / 2 ** 0.5);
   const styles = {
-    fae: { colour: [1, 1, 0.39215687], bright: [0.98039216, 0.6862745, 0.39215684], bloom: 0.5, speed: 4, sway: 0.045, size: 38.6 },
+    fae: { colour: [1, 1, 0.39215687], bright: seen(255, 176, 64), bloom: 0.5, speed: 4, sway: 0.045, size: 38.6 },
     light: { colour: [1, 1, 0.39215687], bright: [1, 1, 0.39215687], bloom: 0.75, speed: 4, sway: 2.5 / 74, size: 74 },
     ask: { colour: [1, 1, 0.39215687], bright: [1, 1, 0.39215687], bloom: 1, speed: 2.5, sway: 2.5 / 54, size: 54 },
     told: { colour: [grey, grey, grey], bright: [grey, grey, grey], bloom: 0.5, speed: 4, sway: 0, size: 38.6 },
     deal: { colour: [1, 1, 0.39215687], bright: [1, 1, 0.39215687], bloom: 0.5, speed: 4, sway: 0, size: 38.6 },
     blood: { colour: [grey, grey, grey], bright: [grey, grey, grey], bloom: 0.5, speed: 4, sway: 0, size: 38.6 },
-    virtuoso: { colour: [grey, grey, grey], bright: [1, 1, 1], bloom: 0.5, speed: 4, sway: 0.045, size: 38.6 },
+    virtuoso: { colour: [grey, grey, grey], bright: [1, 0.26, 0.27], bloom: 0.5, speed: 4, sway: 0.045, size: 38.6 },
     watcher: { colour: [0, 0, 0], bright: [0.6862745, 0.6862745, 0.6862745], bloom: 0.5, speed: 4, sway: 0.045, size: 38.6 },
-    wanderer: { colour: [0, 0, 0], bright: [0.05882353, 0, 0], bloom: 0.5, speed: 4, sway: 0.045, size: 38.6 }
+    wanderer: { colour: [0, 0, 0], bright: seen(168, 14, 30), bloom: 0.5, speed: 4, sway: 0.045, size: 38.6 }
   };
   const spread = 21;
   const threshold = linear(0.5);
