@@ -1,11 +1,11 @@
 @font-face {
   font-family: "Tales";
-  src: url("assets/tales.ttf?9608fc21") format("truetype");
+  src: url("assets/tales.ttf?f8147900") format("truetype");
 }
 
 @font-face {
   font-family: "Marks";
-  src: url("assets/marks.ttf?9608fc21") format("truetype");
+  src: url("assets/marks.ttf?f8147900") format("truetype");
 }
 
 :root {
@@ -277,7 +277,7 @@ blockquote,
 
 .dusk {
   height: calc(var(--p) * 160px);
-  background: url("assets/dusk.webp?9608fc21") 0 0 / calc(var(--p) * 200px) 100%;
+  background: url("assets/dusk.webp?f8147900") 0 0 / calc(var(--p) * 200px) 100%;
 }
 
 .ridge {
@@ -299,19 +299,19 @@ blockquote,
 
 .ridge .far {
   top: calc(var(--p) * 24px);
-  background-image: url("assets/ridge-far.webp?9608fc21");
+  background-image: url("assets/ridge-far.webp?f8147900");
   background-position-x: 30%;
 }
 
 .ridge .mid {
   top: calc(var(--p) * 62px);
-  background-image: url("assets/ridge-mid.webp?9608fc21");
+  background-image: url("assets/ridge-mid.webp?f8147900");
   background-position-x: 70%;
 }
 
 .ridge .near {
   top: calc(var(--p) * 104px);
-  background-image: url("assets/ridge-near.webp?9608fc21");
+  background-image: url("assets/ridge-near.webp?f8147900");
   background-position-x: 50%;
 }
 
@@ -323,9 +323,9 @@ blockquote,
 .earth {
   padding-top: 34vh;
   background:
-    url("assets/gloom.webp?9608fc21") 0 0 / calc(var(--p) * 200px) calc(var(--p) * 120px) repeat-x,
-    url("assets/wall-left.webp?9608fc21") var(--wall) 0 / calc(var(--p) * 200px) repeat-y,
-    url("assets/wall-right.webp?9608fc21") calc(100% - var(--wall)) 0 / calc(var(--p) * 200px) repeat-y,
+    url("assets/gloom.webp?f8147900") 0 0 / calc(var(--p) * 200px) calc(var(--p) * 120px) repeat-x,
+    url("assets/wall-left.webp?f8147900") var(--wall) 0 / calc(var(--p) * 200px) repeat-y,
+    url("assets/wall-right.webp?f8147900") calc(100% - var(--wall)) 0 / calc(var(--p) * 200px) repeat-y,
     #000;
   color: var(--pale);
 }
@@ -345,7 +345,7 @@ blockquote,
   place-items: center;
   margin-right: auto;
   margin-left: auto;
-  background: url("assets/pool.webp?9608fc21") 0 0 / 100% 100%;
+  background: url("assets/pool.webp?f8147900") 0 0 / 100% 100%;
   image-rendering: pixelated;
 }
 
@@ -388,7 +388,7 @@ blockquote,
 
 .clot {
   height: calc(var(--p) * 140px);
-  background: url("assets/clot.webp?9608fc21") 0 0 / calc(var(--p) * 200px) 100%;
+  background: url("assets/clot.webp?f8147900") 0 0 / calc(var(--p) * 200px) 100%;
 }
 
 .light {
@@ -399,7 +399,7 @@ blockquote,
   position: relative;
   height: calc(var(--p) * 500px);
   margin-top: calc(var(--p) * -190px);
-  background: url("assets/dawn.webp?9608fc21") 50% 0 / calc(var(--p) * 1000px) 100% repeat-x;
+  background: url("assets/dawn.webp?f8147900") 50% 0 / calc(var(--p) * 1000px) 100% repeat-x;
 }
 
 .dawn::before,
@@ -410,7 +410,7 @@ blockquote,
   bottom: 0;
   left: 0;
   width: calc(var(--p) * 190px);
-  background: url("assets/flank-left.webp?9608fc21") 0 0 / 100% 100%;
+  background: url("assets/flank-left.webp?f8147900") 0 0 / 100% 100%;
   image-rendering: pixelated;
   mix-blend-mode: lighten;
 }
@@ -418,7 +418,7 @@ blockquote,
 .dawn::after {
   right: 0;
   left: auto;
-  background-image: url("assets/flank-right.webp?9608fc21");
+  background-image: url("assets/flank-right.webp?f8147900");
 }
 
 .restfall {
@@ -426,8 +426,8 @@ blockquote,
   margin-top: calc(var(--p) * -2px);
   padding-top: 12vh;
   background:
-    url("assets/clouds.webp?9608fc21") 40% 0 / calc(var(--p) * 1500px) auto repeat-x,
-    url("assets/clouds.webp?9608fc21") 85% calc(var(--p) * 480px) / calc(var(--p) * 1500px) auto repeat-x,
+    url("assets/clouds.webp?f8147900") 40% 0 / calc(var(--p) * 1500px) auto repeat-x,
+    url("assets/clouds.webp?f8147900") 85% calc(var(--p) * 480px) / calc(var(--p) * 1500px) auto repeat-x,
     var(--pale);
   color: #000;
 }
@@ -452,7 +452,7 @@ blockquote,
   left: 0;
   width: calc(var(--p) * 120px);
   height: calc(var(--p) * 105px);
-  background: url("assets/cliff.webp?9608fc21") 0 0 / 100% 100%;
+  background: url("assets/cliff.webp?f8147900") 0 0 / 100% 100%;
 }
 
 .crag .watcher {
@@ -482,7 +482,7 @@ blockquote,
   left: calc(62% + var(--p) * 40px);
   width: calc(var(--p) * 300px);
   height: calc(var(--p) * 250px);
-  background: url("assets/distance.webp?9608fc21") 0 0 / 100% 100%;
+  background: url("assets/distance.webp?f8147900") 0 0 / 100% 100%;
 }
 
 .ledge {
@@ -491,7 +491,7 @@ blockquote,
   left: calc(62% - var(--p) * 1725px);
   width: calc(var(--p) * 2400px);
   height: calc(var(--p) * 270px);
-  background: url("assets/ledge.webp?9608fc21") 0 0 / 100% 100%;
+  background: url("assets/ledge.webp?f8147900") 0 0 / 100% 100%;
 }
 
 .ledge .wanderer {
@@ -564,7 +564,7 @@ blockquote,
 }
 
 .map .dimness {
-  background: url("assets/dimness.webp?9608fc21") calc(var(--p) * (var(--x) - 600) * 1px) calc(var(--p) * (var(--y) - 370) * 1px) / calc(var(--p) * 1200px) calc(var(--p) * 960px) no-repeat;
+  background: url("assets/dimness.webp?f8147900") calc(var(--p) * (var(--x) - 600) * 1px) calc(var(--p) * (var(--y) - 370) * 1px) / calc(var(--p) * 1200px) calc(var(--p) * 960px) no-repeat;
   opacity: 0;
   transition: opacity .45s;
 }
@@ -737,7 +737,7 @@ blockquote,
   display: block;
   width: 100%;
   height: calc(var(--p) * 150px);
-  background: url("assets/den.webp?9608fc21") 50% 0 / calc(var(--p) * 1000px) 100% repeat-x;
+  background: url("assets/den.webp?f8147900") 50% 0 / calc(var(--p) * 1000px) 100% repeat-x;
   image-rendering: pixelated;
 }
 
@@ -939,7 +939,7 @@ blockquote,
 .bleeding {
   width: calc(var(--p) * 480px);
   height: calc(var(--p) * 270px);
-  background-image: url("assets/bleeding.webp?9608fc21");
+  background-image: url("assets/bleeding.webp?f8147900");
   background-size: calc(var(--p) * 7200px) 100%;
   --w: calc(var(--p) * 480px);
 }
@@ -955,7 +955,7 @@ blockquote,
 .face-turn {
   width: calc(var(--p) * 240px);
   height: calc(var(--p) * 135px);
-  background-image: url("assets/face.webp?9608fc21");
+  background-image: url("assets/face.webp?f8147900");
   background-size: calc(var(--p) * 2160px) 100%;
   --w: calc(var(--p) * 240px);
 }
@@ -963,7 +963,7 @@ blockquote,
 .place {
   width: calc(var(--p) * 480px);
   height: calc(var(--p) * 270px);
-  background-image: url("assets/place.webp?9608fc21");
+  background-image: url("assets/place.webp?f8147900");
   background-size: calc(var(--p) * 11520px) 100%;
   --w: calc(var(--p) * 480px);
 }
@@ -979,7 +979,7 @@ blockquote,
 .poppy {
   width: calc(var(--p) * 6px);
   height: calc(var(--p) * 18px);
-  background-image: url("assets/poppy.webp?9608fc21");
+  background-image: url("assets/poppy.webp?f8147900");
   background-size: calc(var(--p) * 6px) 100%;
   --w: calc(var(--p) * 6px);
 }
@@ -987,7 +987,7 @@ blockquote,
 .rooted {
   width: calc(var(--p) * 84px);
   height: calc(var(--p) * 28px);
-  background-image: url("assets/rooted.webp?9608fc21");
+  background-image: url("assets/rooted.webp?f8147900");
   background-size: calc(var(--p) * 1092px) 100%;
   --w: calc(var(--p) * 84px);
 }
@@ -1003,7 +1003,7 @@ blockquote,
 .rooting {
   width: calc(var(--p) * 480px);
   height: calc(var(--p) * 270px);
-  background-image: url("assets/rooting.webp?9608fc21");
+  background-image: url("assets/rooting.webp?f8147900");
   background-size: calc(var(--p) * 7200px) 100%;
   --w: calc(var(--p) * 480px);
 }
@@ -1019,7 +1019,7 @@ blockquote,
 .virtuoso {
   width: calc(var(--p) * 500px);
   height: calc(var(--p) * 500px);
-  background-image: url("assets/virtuoso.webp?9608fc21");
+  background-image: url("assets/virtuoso.webp?f8147900");
   background-size: calc(var(--p) * 3000px) 100%;
   --w: calc(var(--p) * 500px);
 }
@@ -1035,7 +1035,7 @@ blockquote,
 .wanderer {
   width: calc(var(--p) * 54px);
   height: calc(var(--p) * 66px);
-  background-image: url("assets/wanderer.webp?9608fc21");
+  background-image: url("assets/wanderer.webp?f8147900");
   background-size: calc(var(--p) * 432px) 100%;
   --w: calc(var(--p) * 54px);
 }
@@ -1051,7 +1051,7 @@ blockquote,
 .watcher {
   width: calc(var(--p) * 48px);
   height: calc(var(--p) * 62px);
-  background-image: url("assets/watcher.webp?9608fc21");
+  background-image: url("assets/watcher.webp?f8147900");
   background-size: calc(var(--p) * 1584px) 100%;
   --w: calc(var(--p) * 48px);
 }
@@ -1065,63 +1065,63 @@ blockquote,
 }
 
 .p-ridge {
-  background-image: url("assets/piece-ridge.webp?9608fc21");
+  background-image: url("assets/piece-ridge.webp?f8147900");
 }
 
 .p-ridge::after {
-  background-image: url("assets/gold-ridge.webp?9608fc21");
+  background-image: url("assets/gold-ridge.webp?f8147900");
 }
 
 .p-mountain {
-  background-image: url("assets/piece-mountain.webp?9608fc21");
+  background-image: url("assets/piece-mountain.webp?f8147900");
 }
 
 .p-spur {
-  background-image: url("assets/piece-spur.webp?9608fc21");
+  background-image: url("assets/piece-spur.webp?f8147900");
 }
 
 .p-spur::after {
-  background-image: url("assets/gold-spur.webp?9608fc21");
+  background-image: url("assets/gold-spur.webp?f8147900");
 }
 
 .p-plateau {
-  background-image: url("assets/piece-plateau.webp?9608fc21");
+  background-image: url("assets/piece-plateau.webp?f8147900");
 }
 
 .p-plateau::after {
-  background-image: url("assets/gold-plateau.webp?9608fc21");
+  background-image: url("assets/gold-plateau.webp?f8147900");
 }
 
 .p-roots {
-  background-image: url("assets/piece-roots.webp?9608fc21");
+  background-image: url("assets/piece-roots.webp?f8147900");
 }
 
 .p-roots::after {
-  background-image: url("assets/gold-roots.webp?9608fc21");
+  background-image: url("assets/gold-roots.webp?f8147900");
 }
 
 .p-restfall {
-  background-image: url("assets/piece-restfall.webp?9608fc21");
+  background-image: url("assets/piece-restfall.webp?f8147900");
 }
 
 .p-restfall::after {
-  background-image: url("assets/gold-restfall.webp?9608fc21");
+  background-image: url("assets/gold-restfall.webp?f8147900");
 }
 
 .p-under {
-  background-image: url("assets/piece-under.webp?9608fc21");
+  background-image: url("assets/piece-under.webp?f8147900");
 }
 
 .p-under::after {
-  background-image: url("assets/gold-under.webp?9608fc21");
+  background-image: url("assets/gold-under.webp?f8147900");
 }
 
 .p-chamber {
-  background-image: url("assets/piece-chamber.webp?9608fc21");
+  background-image: url("assets/piece-chamber.webp?f8147900");
 }
 
 .p-chamber::after {
-  background-image: url("assets/gold-chamber.webp?9608fc21");
+  background-image: url("assets/gold-chamber.webp?f8147900");
 }
 
 .z0 {

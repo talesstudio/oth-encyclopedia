@@ -616,7 +616,7 @@ zones.forEach((zone, index) => zone.addEventListener("focus", () => {
 const stage = pick(".visitor");
 const lore = pick(".lore");
 const stageInk = stage.getContext("2d");
-const visit = { asked: false, score: null, sheet: null, time: -1, next: 0, here: false, frame: -1 };
+const visit = { asked: false, score: null, sheets: [], time: -1, rest: 0, next: 0, here: false, frame: -1 };
 
 function noise(name, loud) {
   const buffer = sound.clips[`rooted_${name}`];
@@ -631,17 +631,27 @@ function noise(name, loud) {
   return level;
 }
 
+async function summon() {
+  const answer = await fetch(`../assets/visitor.json${stamp}`);
+  if (!answer.ok) throw new Error(answer.status);
+  const score = await answer.json();
+  visit.sheets = await Promise.all(Array.from({ length: score.sheets }, (_, part) => new Promise((done, lost) => {
+    const sheet = new Image();
+    sheet.onload = () => done(sheet);
+    sheet.onerror = lost;
+    sheet.src = `../assets/visitor-${part}.webp${stamp}`;
+  })));
+  visit.score = score;
+}
+
 function approach(step) {
   const box = stage.getBoundingClientRect();
   if (!visit.asked) {
     if (box.top > height * 3) return;
     visit.asked = true;
-    const sheet = new Image();
-    sheet.src = `../assets/visitor.webp${stamp}`;
-    Promise.all([fetch(`../assets/visitor.json${stamp}`).then(answer => answer.json()), sheet.decode()]).then(([score]) => {
-      visit.score = score;
-      visit.sheet = sheet;
-    }).catch(() => {});
+    summon().catch(() => setTimeout(() => {
+      visit.asked = false;
+    }, 1500));
   }
   if (sound.air && !visit.level) {
     visit.side = sound.air.createStereoPanner();
@@ -652,12 +662,13 @@ function approach(step) {
     for (const name of ["step", "scream", "dig"]) clip(`rooted_${name}`).catch(() => {});
   }
   if (!visit.score) return;
-  const { size: [wide, tall], below, rate, left, events, across } = visit.score;
+  const { size: [wide, tall], below, rate, left, events, across, each } = visit.score;
   const grid = parseFloat(getComputedStyle(stage).getPropertyValue("--p")) || unit;
   const room = Math.ceil(width / grid);
   const middle = (box.top + box.bottom) / 2;
   const here = middle < height * 0.8 && middle > height * 0.1;
-  const entered = here && !visit.here;
+  visit.rest = here && visit.time < 0 && !still ? visit.rest + step : 0;
+  const entered = here && (!visit.here || visit.rest > 9);
   visit.here = here;
   if (still) visit.time = visit.score.leave - 4;
   else if (entered && visit.time < 0) {
@@ -680,7 +691,7 @@ function approach(step) {
     }
     stageInk.clearRect(0, 0, room, 150);
     if (frame >= 0 && frame < left.length) {
-      stageInk.drawImage(visit.sheet, frame % across * wide, Math.floor(frame / across) * tall, wide, tall, x, 131 + below - tall, wide, tall);
+      stageInk.drawImage(visit.sheets[Math.floor(frame / each)], frame % across * wide, Math.floor(frame % each / across) * tall, wide, tall, x, 131 + below - tall, wide, tall);
     }
   }
   if (visit.time < 0 || still) return;
